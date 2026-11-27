@@ -129,6 +129,7 @@
 
 [pull]
     ff = only
+    rebase = false
 
 [push]
     default = current
