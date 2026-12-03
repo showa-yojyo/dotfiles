@@ -112,10 +112,6 @@ case "$OSTYPE" in
         # shellcheck disable=SC2016
         a cygwin-setup='s $(cygpath -m ~/Downloads/setup-x86_64.exe)'
 
-        # Clipboard
-        a ge='getclip'
-        a pu='putclip'
-
         # Assume that Ruby is built for x64-mingw32
         a bundle=bundle.bat
         a gem=gem.bat
@@ -123,13 +119,6 @@ case "$OSTYPE" in
         ;;
     linux*)
         if [[ -v WSL_DISTRO_NAME ]]; then
-            a open=xdg-open
-            a getclip='sed "s/\r//" <(/mnt/c/Program\ Files/PowerShell/7/pwsh.exe -noprofile -command Get-Clipboard)'
-
-            # command line - Copy to clipboard using Bash for Windows - Stack Overflow
-            # <https://stackoverflow.com/questions/43144008/copy-to-clipboard-using-bash-for-windows/>
-            a putclip='iconv -f utf-8 -t utf-16le | clip.exe'
-
             a edit='/mnt/c/Program\ Files/WinGet/Links/edit.exe'
             a notepad='/mnt/c/Windows/System32/Notepad.exe'
 
