@@ -43,7 +43,6 @@ HISTSIZE=1000
 HISTTIMEFORMAT="%F %T "
 
 # Mail Options
-MAILCHECK=0
 
 # Shell Options
 #
