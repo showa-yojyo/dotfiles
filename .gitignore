@@ -1,11 +1,18 @@
 # .gitignore for dotfiles
 
+# Docker
+docker/.token_seed
+docker/.token_seed.lock
 docker/buildx
+docker/config.json
 
 ipython/profile_*/db
 ipython/profile_*/history.sqlite
 
 gh/hosts.yml
+
+# uv
+uv/uv-receipt.json
 
 # XML
 .resolver/CatalogManager.properties.*.bak
